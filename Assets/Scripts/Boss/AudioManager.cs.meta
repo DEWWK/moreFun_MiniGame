@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 23cfc5731d53fd249b0296df529a248a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - powerPelletEaten: {fileID: 8300000, guid: ec199f0425c0f224ba7053244b9aab0a, type: 3}
+  - powerPelletActive: {fileID: 8300000, guid: bccba5f3914a52c43b1705b934f9bf15, type: 3}
+  - audioSource: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

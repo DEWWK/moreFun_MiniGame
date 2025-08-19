@@ -1,0 +1,31 @@
+# Ignore Unity-specific files and folders
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+UserSettings/
+.vs/
+
+# Ignore system-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore Visual Studio files
+.vsconfig
+.vscode/
+*.csproj
+*.sln
+*.user
+*.userosscache
+*.suo
+*.tmp
+*.pidb
+*.sublime-workspace
+*.sublime-project
+
+# Ignore other configuration or IDE-specific files
+.idea/
+
+# Ignore result files and logs
+result.txt
